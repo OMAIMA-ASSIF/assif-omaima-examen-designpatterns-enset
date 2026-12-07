@@ -1,5 +1,7 @@
 package net.omaima.domain.model;
 
+import net.omaima.domain.tarification.PolitiqueTarifaire;
+
 import java.util.Objects;
 
 public final class Troncon implements TronconTarifable {

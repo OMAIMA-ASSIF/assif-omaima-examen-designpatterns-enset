@@ -1,6 +1,8 @@
 package net.omaima.domain.model;
 
 
+import net.omaima.domain.tarification.PolitiqueTarifaire;
+
 public interface TronconTarifable {
     Site depart();
 
