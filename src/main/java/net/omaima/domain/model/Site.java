@@ -1,5 +1,7 @@
 package net.omaima.domain.model;
 
+import net.omaima.domain.enums.TypeSite;
+
 import java.util.Objects;
 
 public record Site(String code, String nom, TypeSite type) {

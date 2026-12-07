@@ -1,4 +1,4 @@
-package net.omaima.domain.model;
+package net.omaima.domain.enums;
 
 public enum TypeSite {
     DEPOT,
